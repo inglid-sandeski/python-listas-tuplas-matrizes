@@ -1,6 +1,6 @@
 # 🐍 Listas, Tuplas e Matrizes em Python
 
-Resolução de **30 exercícios** de lógica de programação em Python sobre listas, tuplas e matrizes, feitos na disciplina de Algoritmos do curso de Sistemas de Informação (UNEMAT).
+Resolução de **30 exercícios** de lógica de programação em Python sobre listas, tuplas e matrizes, feitos como lista de atividades no curso de Sistemas de Informação (UNEMAT).
 
 Cada arquivo traz o enunciado no início (como docstring) e a solução logo abaixo, usando só a biblioteca padrão do Python.
 
